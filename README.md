@@ -17,7 +17,6 @@
 
 I merge technology and business. Two decades in software engineering and product development, working with startups and established firms worldwide.
 
-🏢 **Currently:** CTO at [Techtiz](https://techtiz.co/)
 🤖 **Focus now:** AI assistants, RAG pipelines and workflow automation for real business processes
 🌐 **Track record:** high-adoption mobile and web apps, team management, end-user-centric development, product assurance
 💬 **Fluent in both "tech" and "exec" conversations**
