@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=180&section=header&text=Adnan%20Naeem&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CTO%20at%20Techtiz%20%7C%20AI%20Automation%20%7C%20RAG%20Systems%20%7C%20Product%20Engineering&descSize=16&descAlignY=58" alt="Header" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=Building+AI+products+that+ship+and+get+used;RAG+assistants+on+your+own+business+data;Workflow+automation+with+measurable+ROI;Two+decades+of+software+engineering)](https://techtiz.co/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=Building+AI+products+that+ship+and+get+used;Agentic+AI+and+Claude+Code+workflows;RAG+assistants+on+your+own+business+data;Workflow+automation+with+measurable+ROI;Two+decades+of+software+engineering)](https://techtiz.co/)
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adnan-naeem-442620130)
 [![Github](https://img.shields.io/badge/GitHub-181717.svg?style=for-the-badge&logo=GitHub&logoColor=white)](https://github.com/adnan1naeem)
@@ -17,7 +17,8 @@
 
 I merge technology and business. Two decades in software engineering and product development, working with startups and established firms worldwide.
 
-🤖 **Focus now:** AI assistants, RAG pipelines and workflow automation for real business processes
+🏢 **Currently:** CTO at [Techtiz](https://techtiz.co/)
+🤖 **Focus now:** agentic AI, Claude Code workflows, RAG pipelines and workflow automation for real business processes
 🌐 **Track record:** high-adoption mobile and web apps, team management, end-user-centric development, product assurance
 💬 **Fluent in both "tech" and "exec" conversations**
 
@@ -33,9 +34,40 @@ I build AI systems that connect to your data and your tools, then measure whethe
 | **Support Automation** | Drafts or resolves tier-1 tickets, escalates the rest to a human | RAG, helpdesk API, guardrails |
 | **Document Processing** | Extracts fields from invoices, contracts and forms into your system | LLM extraction, validation rules, human review queue |
 | **Sales and Ops Agents** | Lead enrichment, CRM updates, report generation, follow-up drafts | Agents, n8n or custom workers, CRM APIs |
+| **Agentic AI Workflows** | Multi-step agents that plan, call tools, check their own work and hand off to a human for risky actions | Claude Agent SDK, tool use, MCP, LangGraph |
+| **MCP Integrations** | Connect AI assistants to your CRM, database, Slack, Drive and internal APIs through the Model Context Protocol | MCP servers, OAuth, Node, Python |
+| **AI-Assisted Engineering** | Faster delivery with Claude Code, code review agents, test generation and automated refactors, with human sign-off on every merge | Claude Code, GitHub Actions, CI |
 | **AI Features in Apps** | Search, chat, summarization and recommendations inside mobile and web products | Flutter, React, Node, Python |
 
-**Tools I work with:** `Python` `Node.js` `Flutter` `React` `LangChain` `LlamaIndex` `OpenAI` `Anthropic Claude` `pgvector` `Pinecone` `Supabase` `n8n` `Docker` `AWS`
+**Tools I work with:** `Python` `Node.js` `Flutter` `React` `Claude Code` `Claude Agent SDK` `MCP` `LangChain` `LangGraph` `LlamaIndex` `OpenAI` `Anthropic Claude` `pgvector` `Pinecone` `Supabase` `n8n` `Docker` `AWS`
+
+### 🕹 Reference Agentic Architecture
+
+```mermaid
+flowchart TD
+    U[Goal or Trigger] --> P[Planner Agent]
+    P --> T{Tools via MCP}
+    T --> T1[CRM and Email]
+    T --> T2[Database and RAG]
+    T --> T3[Code and Browser]
+    T1 --> V[Verifier Agent]
+    T2 --> V
+    T3 --> V
+    V -->|Low risk| D[Auto Execute]
+    V -->|High risk| H[Human Approval]
+    H --> D
+    D --> L[Audit Log and Evals]
+    L --> P
+```
+
+**Design rules I follow for agents:**
+
+- Read-only by default. Write actions (send, pay, delete) need approval until the agent proves reliable.
+- Every run is logged, so failures can be traced and replayed.
+- Each agent has an eval set. No eval set means no production launch.
+- Spend and step limits on every run to prevent runaway cost.
+
+**Honest limits:** agents fail more often than demos suggest, especially on long multi-step tasks. Expect to keep a human in the loop for anything involving money, customers or irreversible changes.
 
 ### 🧠 Reference RAG Architecture
 
@@ -106,7 +138,11 @@ I scope pilots to test these risks first, with a fixed budget and a clear stop o
 <details>
     <summary>view list...</summary>
     <ul>
+        <li>Agentic AI and Multi-Agent Systems</li>
         <li>AI and RAG Solution Design</li>
+        <li>Claude Code and AI-Assisted Development</li>
+        <li>MCP (Model Context Protocol) Integrations</li>
+        <li>LLM Evaluation and Guardrails</li>
         <li>Workflow Automation</li>
         <li>Product Management</li>
         <li>Product Analytics</li>
