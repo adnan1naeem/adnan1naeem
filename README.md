@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=180&section=header&text=Adnan%20Naeem&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CTO%20at%20Techtiz%20%7C%20AI%20Automation%20%7C%20RAG%20Systems%20%7C%20Product%20Engineering&descSize=16&descAlignY=58" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=180&section=header&text=Adnan%20Naeem&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Agentic%20AI%20%7C%20AI%20Automation%20%7C%20RAG%20Systems%20%7C%20Product%20Engineering&descSize=16&descAlignY=58" alt="Header" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=Building+AI+products+that+ship+and+get+used;Agentic+AI+and+Claude+Code+workflows;RAG+assistants+on+your+own+business+data;Workflow+automation+with+measurable+ROI;Two+decades+of+software+engineering)](https://techtiz.co/)
 
@@ -17,7 +17,6 @@
 
 I merge technology and business. Two decades in software engineering and product development, working with startups and established firms worldwide.
 
-🏢 **Currently:** CTO at [Techtiz](https://techtiz.co/)
 🤖 **Focus now:** agentic AI, Claude Code workflows, RAG pipelines and workflow automation for real business processes
 🌐 **Track record:** high-adoption mobile and web apps, team management, end-user-centric development, product assurance
 💬 **Fluent in both "tech" and "exec" conversations**
