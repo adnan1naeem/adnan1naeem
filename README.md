@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=180&section=header&text=Adnan%20Naeem&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Agentic%20AI%20%7C%20AI%20Automation%20%7C%20RAG%20Systems%20%7C%20Product%20Engineering&descSize=16&descAlignY=58" alt="Header" />
 
+<a href="https://www.upwork.com/freelancers/adnann39"><img src="photo.jpg" width="120" height="120" alt="Adnan Naeem" /></a>
+
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6366F1&center=true&vCenter=true&width=700&lines=Building+AI+products+that+ship+and+get+used;Agentic+AI+and+Claude+Code+workflows;RAG+assistants+on+your+own+business+data;Workflow+automation+with+measurable+ROI;Two+decades+of+software+engineering)](https://techtiz.co/)
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adnan-naeem-442620130)
